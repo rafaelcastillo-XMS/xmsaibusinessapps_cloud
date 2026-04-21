@@ -214,8 +214,8 @@ h1 {
   }
 
   h1 {
-    max-width: 16ch;
-    font-size: clamp(1.85rem, 9vw, 2.6rem);
+    max-width: 24ch;
+    font-size: clamp(1.4rem, 7vw, 2rem);
   }
 
   .lede {
