@@ -1,0 +1,14 @@
+{
+  "name": "Xperience Marketing Solution Business Apps",
+  "short_name": "XMS Business Apps",
+  "icons": [
+    {
+      "src": "/favicon.webp",
+      "sizes": "592x592",
+      "type": "image/webp"
+    }
+  ],
+  "theme_color": "#04111f",
+  "background_color": "#04111f",
+  "display": "standalone"
+}

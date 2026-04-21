@@ -1,0 +1,54 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const companyName = 'Xperience Marketing Solution Business Apps';
+const contactEmail = 'rafael.castillo@xperienceusa.com';
+const contactSubject = 'Inquiry from the Coming Soon page';
+const contactBody = `Hello Xperience Marketing Solution Business Apps team,
+
+I came across your coming soon page and would like to learn more about the platform and upcoming business apps ecosystem.
+
+Please feel free to share any relevant information when available.
+
+Best regards,`;
+const mailtoQuery = new URLSearchParams({
+  subject: contactSubject,
+  body: contactBody
+}).toString();
+---
+
+<BaseLayout
+  title={`${companyName} | Coming Soon`}
+  description="A modern business apps ecosystem is currently in development."
+>
+  <main class="page-shell">
+    <section class="hero">
+      <div class="hero__inner">
+        <!-- Replace this asset later if you export a cleaner transparent header logo. -->
+        <img
+          class="hero__logo"
+          src="/assets/xms-logo-primary.webp"
+          alt={`${companyName} logo`}
+          loading="eager"
+        />
+
+        <div class="hero__content">
+          <p class="eyebrow">Coming Soon</p>
+          <h1>Modern business apps, thoughtfully built.</h1>
+          <p class="lede">
+            Xperience Marketing Solution Business Apps is building a refined ecosystem
+            for smarter operations, connected workflows, and modern digital growth.
+          </p>
+
+          <a class="contact-link" href={`mailto:${contactEmail}?${mailtoQuery}`}>
+            Contact
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>{companyName}</p>
+  </footer>
+</BaseLayout>
